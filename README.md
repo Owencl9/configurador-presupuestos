@@ -458,10 +458,10 @@ lo comprueban sobre el contenido real del navegador.
 - ✅ `Content-Security-Policy` estricta, vigilada por los tests E2E, y
   Dependabot para las dependencias y para las acciones del workflow
 
-### Fuera del repositorio
+### Presentación y vídeo
 
-Las diapositivas y el vídeo de demostración se entregan aparte, junto con la
-entrega del máster.
+- [Diapositivas de la presentación](docs/presentacion.pdf)
+- [Vídeo de demostración](https://drive.google.com/file/d/1SRB8n4-0PHkv3Utzquv_hyi1OIpEX13Q/view?usp=drive_link)
 
 ## Despliegue
 
